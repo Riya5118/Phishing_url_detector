@@ -1,7 +1,7 @@
-# Phishing_url_detector
+# Threat_url_detector
 AI powered phishing detection
 
-# 🔐 Phishing URL Detector
+# 🔐 Threat URL Detector
 
 A Machine Learning web application that detects whether a URL is phishing or legitimate.
 
